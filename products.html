@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Productos — Agrovetec S.R.L.</title>
+  <meta name="description" content="Catálogo completo de productos Agrovetec: insecticidas, herbicidas, funguicidas, coadyuvantes, fertilizantes y línea veterinaria.">
+  <link rel="shortcut icon" href="img/logos/AGROVETEC-LOGO-AZUL.png">
+
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="home">
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="img/logos/AGROVETEC-LOGO-AZUL.png" alt="Agrovetec S.R.L.">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+          <span class="custom-toggler-icon"><i class="fa-solid fa-bars"></i></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMain">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link active" href="products.html">Productos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contactos</a></li>
+            <li class="nav-item">
+              <a class="nav-link nav-wa-btn" href="https://api.whatsapp.com/send/?phone=595985579014" target="_blank">
+                <i class="fa-brands fa-whatsapp me-1"></i> WhatsApp
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- ===== END NAVBAR ===== -->
+
+
+  <!-- ===== PAGE BANNER ===== -->
+  <div class="page-banner">
+    <div class="container">
+      <h1>Nuestros Productos</h1>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+          <li class="breadcrumb-item active">Productos</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+  <!-- ===== END PAGE BANNER ===== -->
+
+
+  <!-- ===== FILTER + CATALOG ===== -->
+  <section class="py-5">
+    <div class="container">
+
+      <!-- Filter bar -->
+      <div class="d-flex flex-wrap align-items-center justify-content-between mb-2 gap-2">
+        <div class="filter-bar mb-0">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="insecticidas">Insecticidas</button>
+          <button class="filter-btn" data-filter="herbicidas">Herbicidas</button>
+          <button class="filter-btn" data-filter="funguicidas">Funguicidas</button>
+          <button class="filter-btn" data-filter="coadyuvantes">Coadyuvantes</button>
+          <button class="filter-btn" data-filter="fertilizantes">Fertilizantes</button>
+          <button class="filter-btn" data-filter="veterinario">Veterinario</button>
+        </div>
+        <a href="img/catalog/AGROVETEC_CATALOGO.pdf" target="_blank" class="btn btn-outline-navy btn-sm">
+          <i class="fa-solid fa-file-pdf me-1"></i> Descargar Catálogo
+        </a>
+      </div>
+
+      <!-- Result count -->
+      <p class="text-muted mb-4" style="font-size:.88rem;">
+        Mostrando <span id="productCount">0</span> productos
+      </p>
+
+      <!-- Product Grid -->
+      <div class="row g-4" id="productGrid">
+
+        <!-- ======= INSECTICIDAS ======= -->
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="insecticidas" id="insecticidas">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-bug"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-insecticidas">Insecticida</span>
+              <h5 class="product-name">Jumper Max</h5>
+              <p class="product-composition">Fipronil 80% — WG</p>
+              <p class="product-description">Actúa por contacto e ingestión sobre el sistema nervioso central de los insectos. Ideal para rotaciones con el objeto de prevenir posibles resistencias.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>500 g / 1 kg</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Jumper%20Max" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="insecticidas">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-bug"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-insecticidas">Insecticida</span>
+              <h5 class="product-name">Thiametra 75</h5>
+              <p class="product-composition">Tiametoxam 75% — WG</p>
+              <p class="product-description">Neonicotinoide de amplio espectro y acción residual. Actúa por contacto e ingestión afectando el sistema nervioso de los insectos. No produce retraso en el crecimiento de plántulas.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Sobres 500 g</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Thiametra%2075" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="insecticidas">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-bug"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-insecticidas">Insecticida</span>
+              <h5 class="product-name">Acura Max</h5>
+              <p class="product-composition">Lambdacialotrina 20%</p>
+              <p class="product-description">Insecticida de amplio espectro con mayor poder residual. Actúa sobre el sistema nervioso provocando hiperexcitación y parálisis. Actividad ovicida, adulticida y propiedades repelentes.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Acura%20Max" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- ======= HERBICIDAS ======= -->
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="herbicidas" id="herbicidas">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-herbicidas">Herbicida</span>
+              <h5 class="product-name">Atributo Plus</h5>
+              <p class="product-composition">Aminopiralida 5% + Picloram 10% + Triclopir 15% — EW</p>
+              <p class="product-description">Herbicida sistémico selectivo para control de malezas de hoja ancha, herbáceas, semi-arbustivas y arbustivas en pastizales y potreros. Control de malezas resistentes a la mayoría de herbicidas.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>1 L / 5 L / 20 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Atributo%20Plus" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="herbicidas">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-herbicidas">Herbicida</span>
+              <h5 class="product-name">Hack</h5>
+              <p class="product-composition">2,4 D 24% + Picloram 6,41% — SL</p>
+              <p class="product-description">Herbicida sistémico para control de malezas de hoja ancha, herbáceas y leñosas en pastizales y potreros. La combinación Picloram + 2,4 D permite el control de malezas resistentes.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>1 L / 5 L / 20 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Hack" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="herbicidas">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-herbicidas">Herbicida</span>
+              <h5 class="product-name">Runner</h5>
+              <p class="product-composition">Picloram 24% — SL</p>
+              <p class="product-description">Herbicida post-emergente sistémico para control de dicotiledóneas de porte arbóreo y arbustivo en pasturas. Se absorbe por vía radicular y foliar, trasladándose por floema y xilema.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>1 L / 5 L / 20 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Runner" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- ======= FUNGUICIDAS ======= -->
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="funguicidas" id="funguicidas">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-flask"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-funguicidas">Funguicida</span>
+              <h5 class="product-name">Próximamente</h5>
+              <p class="product-composition">Línea en desarrollo</p>
+              <p class="product-description">Nuestra línea de funguicidas está en proceso de incorporación al catálogo. Consultenos para más información sobre disponibilidad.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-clock me-1"></i>Disponible pronto</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20la%20linea%20de%20Funguicidas" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- ======= COADYUVANTES ======= -->
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="coadyuvantes" id="coadyuvantes">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-droplet"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-coadyuvantes">Coadyuvante</span>
+              <h5 class="product-name">Próximamente</h5>
+              <p class="product-composition">Línea en desarrollo</p>
+              <p class="product-description">Nuestra línea de coadyuvantes está en proceso de incorporación al catálogo. Consultenos para más información sobre disponibilidad.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-clock me-1"></i>Disponible pronto</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20la%20linea%20de%20Coadyuvantes" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- ======= FERTILIZANTES ======= -->
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="fertilizantes" id="fertilizantes">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-seedling"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-fertilizantes">Fertilizante</span>
+              <h5 class="product-name">Próximamente</h5>
+              <p class="product-composition">Línea en desarrollo</p>
+              <p class="product-description">Nuestra línea de fertilizantes está en proceso de incorporación al catálogo. Consultenos para más información sobre disponibilidad.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-clock me-1"></i>Disponible pronto</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20la%20linea%20de%20Fertilizantes" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- ======= VETERINARIO ======= -->
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario" id="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Aktus Vet</h5>
+              <p class="product-composition">Ivermectina 1% + Aceite de Palo Santo 1% — Pour-On</p>
+              <p class="product-description">Endectocida de amplio espectro para control de parasitosis internas y externas en bovinos. Controla nemátodos gastrointestinales, garrapatas, mosca de los cuernos y piojos.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Aktus%20Vet" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Skill Vet</h5>
+              <p class="product-composition">Abamectina 1% — Pour-On</p>
+              <p class="product-description">Control y tratamiento de parasitosis internas y externas en bovinos. Amplio espectro contra nemátodos gastrointestinales, garrapatas, mosca de los cuernos y ácaros de la sarna.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Skill%20Vet" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Skill Plus Vet</h5>
+              <p class="product-composition">Abamectina 0,6% + Fipronil 0,9% + Aceite de Palo Santo 1%</p>
+              <p class="product-description">Antiparasitario externo-interno de amplio espectro para bovinos. Garrapaticida, mosquicida, piojicida, nuchicida, sarnicida y repelente en una sola aplicación.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Skill%20Plus%20Vet" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Jumper Vet</h5>
+              <p class="product-composition">Fipronil 1% — Pour-On</p>
+              <p class="product-description">Tratamiento y control de garrapatas (hasta 8 semanas), mosca de los cuernos (hasta 6 semanas) y piojos. Especialmente eficaz en poblaciones resistentes a otros parasiticidas.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Jumper%20Vet" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Trine Vet</h5>
+              <p class="product-composition">Cipermetrina 6% — Pour-On</p>
+              <p class="product-description">Control de piojos chupadores y masticadores, mosca de los cuernos, garrapatas y sarna. Acción acaricida, insecticida y repelente de insectos para bovinos, ovinos y porcinos.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Trine%20Vet" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Trine Plus Vet</h5>
+              <p class="product-composition">Cipermetrina 6% + Butóxido de Piperonilo 7% + Carbaryl 2%</p>
+              <p class="product-description">Antiparasitario externo de amplio espectro. Acción piojicida, garrapaticida y repelente de insectos. Indicado para bovinos, equinos, ovinos y porcinos.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Trine%20Plus%20Vet" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Akzuron Vet</h5>
+              <p class="product-composition">Fluazurón 2,5% — Pour-On</p>
+              <p class="product-description">Inhibe el crecimiento de garrapatas interrumpiendo su ciclo de vida. Las hembras adultas tratadas no producen huevos viables, eliminando paulatinamente la carga parasitaria.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Akzuron%20Vet" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Akzuron Plus Vet</h5>
+              <p class="product-composition">Fluazurón 2,6% + Fipronil 1,3% — Pour-On</p>
+              <p class="product-description">Ectoparasiticida de larga acción. Combina el poder adulticida del fipronil con la acción reguladora de crecimiento del fluazurón. Protección contra garrapatas por hasta 12 semanas.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Akzuron%20Plus%20Vet" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Akzuron Duo Vet</h5>
+              <p class="product-composition">Fluazurón 3,2% + Abamectina 1% + Aceite de Palo Santo 1%</p>
+              <p class="product-description">Ecto y endoparasiticida de larga acción. Control estratégico de garrapatas, mosca de los cuernos y tórsalos. También indicado contra nemátodos gastrointestinales.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Akzuron%20Duo%20Vet" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Akzuron Penta Vet</h5>
+              <p class="product-composition">Fluazurón 3% + Clorpirifós 7% + Cipermetrina 6% + BPO 5% + Citronella 0,5%</p>
+              <p class="product-description">Antiparasitario externo de 5 activos para control estratégico de garrapatas y piojos. Acción acaricida, insecticida y repelente de amplio espectro para bovinos.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Akzuron%20Penta%20Vet" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Pirifos Vet</h5>
+              <p class="product-composition">Cipermetrina 8% + Clorpirifós 9% + Citronella 0,5%</p>
+              <p class="product-description">Antiparasitario externo de amplia acción para bovinos, equinos, ovinos y suinos. Garrapaticida, mosquicida, piojicida, sarnicida y repelente.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Pirifos%20Vet" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Pirifos Plus Vet</h5>
+              <p class="product-composition">Cipermetrina 15% + Clorpirifós 25% + Citronella 1%</p>
+              <p class="product-description">Control de parásitos externos en bovinos y porcinos. También indicado para fumigación de galpones avícolas. Garrapaticida, mosquicida, piojicida y sarnicida.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-box me-1"></i>Envases 1 L</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Pirifos%20Plus%20Vet" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Eco Trampa</h5>
+              <p class="product-composition">Trampa ecológica — 100% atóxico</p>
+              <p class="product-description">Trampa ecológica para moscas libre de insecticidas. Reduce eficazmente la población de moscas en granjas pecuarias, avícolas, porcinas e industria alimenticia. Eficiencia comprobada por más de 18 años.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-recycle me-1"></i>100% orgánico</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Eco%20Trampa" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Detergente Ácido</h5>
+              <p class="product-composition">Detergente desincrustante ácido</p>
+              <p class="product-description">Limpieza de máquinas de ordeño, equipos para la industria alimentaria y enfriadores de leche. Elimina incrustaciones de caseína y minerales (piedra de leche). Uso veterinario e industrial.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-industry me-1"></i>Uso vet. / industrial</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Detergente%20Acido" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 product-item" data-category="veterinario">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <i class="fa-solid fa-cow"></i>
+            </div>
+            <div class="product-body">
+              <span class="product-category cat-veterinario">Veterinario</span>
+              <h5 class="product-name">Detergente Alcalino</h5>
+              <p class="product-composition">Detergente desinfectante alcalino clorado</p>
+              <p class="product-description">Higiene de máquinas de ordeño y equipos de la industria alimentaria. Elimina grasa y proteína. Su acción desinfectante garantiza la eliminación de bacterias y microorganismos. No ataca acero inoxidable.</p>
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <small class="text-muted"><i class="fa-solid fa-industry me-1"></i>Uso vet. / industrial</small>
+                <a href="https://api.whatsapp.com/send/?phone=595985579014&text=Hola,%20me%20interesa%20el%20producto%20Detergente%20Alcalino" target="_blank" class="btn btn-green btn-sm">
+                  <i class="fa-brands fa-whatsapp me-1"></i>Consultar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- End Product Grid -->
+
+      <!-- No results message -->
+      <div id="noResults" class="text-center py-5" style="display:none;">
+        <i class="fa-solid fa-magnifying-glass fa-2x text-muted mb-3"></i>
+        <p class="text-muted">No se encontraron productos en esta categoría.</p>
+      </div>
+
+    </div>
+  </section>
+  <!-- ===== END FILTER + CATALOG ===== -->
+
+
+  <!-- ===== CTA STRIP ===== -->
+  <div class="bg-navy-dark py-4">
+    <div class="container">
+      <div class="row align-items-center text-center text-md-start">
+        <div class="col-md-8">
+          <h4 class="mb-1" style="color:var(--white); font-family:var(--font-heading);">¿No encontrás lo que buscás?</h4>
+          <p class="mb-0" style="color:rgba(255,255,255,.7); font-size:.95rem;">Contactá a nuestro equipo de ventas — tenemos soluciones para cada necesidad del campo.</p>
+        </div>
+        <div class="col-md-4 mt-3 mt-md-0 text-md-end">
+          <a href="https://api.whatsapp.com/send/?phone=595985579014" target="_blank" class="btn btn-green btn-md">
+            <i class="fa-brands fa-whatsapp me-1"></i> Consultar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ===== END CTA STRIP ===== -->
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <img src="img/logos/AGROVETEC-LOGO-MINIMALISTA02.png" alt="Agrovetec S.R.L." class="footer-logo">
+          <p class="footer-tagline">Soluciones agrícolas y veterinarias para el campo paraguayo. Calidad, respaldo y cobertura nacional.</p>
+          <ul class="social-icons mt-3">
+            <li><a href="https://www.facebook.com/agrovetec.py/" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="https://www.instagram.com/agrovetec.py/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://api.whatsapp.com/send/?phone=595985579014" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></li>
+            <li><a href="https://linktr.ee/agrovetec.py" target="_blank" aria-label="Linktree"><i class="fa-solid fa-link"></i></a></li>
+          </ul>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h5>Navegación</h5>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="products.html">Productos</a></li>
+            <li><a href="contact.html">Contactos</a></li>
+            <li><a href="img/catalog/AGROVETEC_CATALOGO.pdf" target="_blank">Catálogo PDF</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Líneas de Producto</h5>
+          <ul>
+            <li><a href="#insecticidas">Insecticidas</a></li>
+            <li><a href="#herbicidas">Herbicidas</a></li>
+            <li><a href="#funguicidas">Funguicidas</a></li>
+            <li><a href="#coadyuvantes">Coadyuvantes</a></li>
+            <li><a href="#fertilizantes">Fertilizantes</a></li>
+            <li><a href="#veterinario">Veterinario</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Contacto</h5>
+          <div class="footer-contact">
+            <p><i class="fa-solid fa-location-dot"></i> Ciudad del Este, Alto Paraná, Paraguay</p>
+            <a href="https://api.whatsapp.com/send/?phone=595985579014" target="_blank"><i class="fa-brands fa-whatsapp"></i> +595 985 579 014</a>
+            <a href="https://www.facebook.com/agrovetec.py/" target="_blank"><i class="fa-brands fa-facebook"></i> agrovetec.py</a>
+            <a href="https://www.instagram.com/agrovetec.py/" target="_blank"><i class="fa-brands fa-instagram"></i> @agrovetec.py</a>
+            <a href="https://linktr.ee/ventasagrovetec" target="_blank"><i class="fa-solid fa-link"></i> Ventas — Linktree</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <p class="mb-1 mb-md-0">&copy; 2025 Agrovetec S.R.L. Todos los derechos reservados.</p>
+        <p class="mb-0">Ciudad del Este, Paraguay</p>
+      </div>
+    </div>
+  </footer>
+  <!-- ===== END FOOTER ===== -->
+
+
+  <!-- WhatsApp Float -->
+  <a href="https://api.whatsapp.com/send/?phone=595985579014" class="wa-float" target="_blank" aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Top Scroll -->
+  <a href="#home" class="top-scroll" aria-label="Volver arriba">
+    <i class="fa-solid fa-angle-up"></i>
+  </a>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+
+  <script>
+    // ---- Product Filter ----
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const productItems = document.querySelectorAll('.product-item');
+    const productCount = document.getElementById('productCount');
+    const noResults = document.getElementById('noResults');
+
+    function updateCount() {
+      const visible = document.querySelectorAll('.product-item:not([style*="display: none"])').length;
+      productCount.textContent = visible;
+      noResults.style.display = visible === 0 ? 'block' : 'none';
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.dataset.filter;
+
+        productItems.forEach(item => {
+          if (filter === 'all' || item.dataset.category === filter) {
+            item.style.display = '';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+
+        updateCount();
+
+        // Scroll to anchor if filtering by category
+        if (filter !== 'all') {
+          const anchor = document.getElementById(filter);
+          if (anchor) {
+            setTimeout(() => {
+              anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 50);
+          }
+        }
+      });
+    });
+
+    // ---- URL hash filter on load ----
+    window.addEventListener('DOMContentLoaded', () => {
+      updateCount();
+      const hash = window.location.hash.replace('#', '');
+      if (hash) {
+        const matchBtn = document.querySelector(`.filter-btn[data-filter="${hash}"]`);
+        if (matchBtn) matchBtn.click();
+      }
+    });
+
+    // ---- Top scroll ----
+    const topScroll = document.querySelector('.top-scroll');
+    window.addEventListener('scroll', () => {
+      topScroll.style.display = window.scrollY > 400 ? 'flex' : 'none';
+    });
+  </script>
+
+</body>
+</html>
